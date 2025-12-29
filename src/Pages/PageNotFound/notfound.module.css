@@ -1,0 +1,22 @@
+.notFoundSection {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  gap: 40px;
+  background-image: url(/images/other/bg.webp),
+    linear-gradient(#000000b3, #000000b3);
+  background-position: 50%, 0 0;
+  background-size: cover, auto;
+  background-repeat: no-repeat;
+}
+
+.notFoundImage {
+  filter: brightness(0) invert(1);
+  max-width: 200px;
+  width: 100%;
+  object-fit: contain;
+}

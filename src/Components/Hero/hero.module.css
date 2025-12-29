@@ -1,0 +1,101 @@
+/* hero outer parent */
+.heroMainWrapper {
+  min-height: 350vh;
+  pointer-events: auto;
+  display: block;
+  position: relative;
+  overflow: visible;
+  opacity: 1;
+}
+
+/* hero sticky on scroll */
+.heroSectionWrapper {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.heroSection {
+  max-width: 100%;
+  width: 100%;
+  background: var(--blue-background);
+  min-height: auto;
+}
+
+/* hero inner content */
+.heroInner {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  min-height: auto;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: end;
+}
+
+/* hero main image */
+.heroImage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 5;
+  transition: all 0.3s ease;
+  max-width: 100%;
+}
+
+/* hero behind main image blur bg */
+.heroBlur {
+  z-index: 2;
+  aspect-ratio: 1;
+  opacity: 1;
+  filter: blur(10rem);
+  background-color: var(--blur-background);
+  border-radius: 50%;
+  width: 60%;
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  right: auto;
+  transform: translate(-50%, 50%);
+}
+
+/* hero text area */
+.heroTextMain {
+  position: absolute;
+  bottom: 50%;
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  right: auto;
+  transform: translate(-50%, 50%);
+  z-index: 30;
+}
+
+/* hero large heading text */
+.heroLargeText {
+  font-size: var(--hero-heading);
+  font-family: var(--heading-font);
+  letter-spacing: -5px;
+  line-height: 1em;
+  z-index: 50;
+  font-weight: 700;
+  color: var(--white-color);
+  text-transform: uppercase;
+}
+
+/* hero sub heading text */
+.heroSmallText {
+  color: var(--white-color);
+}
+
+@media (max-width: 767.98px) {
+  .heroImage {
+    object-fit: cover;
+    object-position: 50% 50%;
+  }
+}

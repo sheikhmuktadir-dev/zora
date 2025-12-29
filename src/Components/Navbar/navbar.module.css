@@ -1,0 +1,140 @@
+.navBar {
+  position: absolute;
+  top: 20px;
+  margin: 0;
+  padding: 0;
+  line-height: 1;
+  height: 80px;
+  max-width: 100%;
+  width: 100%;
+  background: transparent;
+  display: flex;
+  z-index: 99999;
+  align-items: center;
+}
+
+.navInner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+}
+
+/* nav logo area */
+.logoArea {
+  position: relative;
+}
+
+/* nav main logo */
+.logoMain {
+  position: relative;
+  font-size: 3rem;
+  font-family: var(--heading-font);
+  color: var(--white-color);
+}
+
+.navBarWhite .logoMain {
+  color: var(--black-color);
+}
+
+.navContent {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+
+/* nav list */
+.navList {
+  position: relative;
+  display: flex;
+  align-items: center;
+  line-height: 1;
+  padding: 0;
+  gap: 40px;
+}
+
+.navItem {
+  position: relative;
+}
+
+/* nav link  */
+.navLink {
+  position: relative;
+  font-size: var(--normal-fontsize);
+  font-weight: 400;
+  line-height: 1em;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  color: var(--white-color);
+}
+
+.navBarWhite .navLink {
+  color: var(--black-color);
+}
+
+.navToggle {
+  display: none;
+}
+
+@media (max-width: 1023.98px) {
+  .navBar {
+    top: 10px;
+  }
+
+  .logoArea {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    width: 100%;
+  }
+
+  .navContent {
+    position: fixed;
+    width: 60%;
+    background: #fff;
+    top: 0;
+    flex: none;
+    justify-content: center;
+    left: 0;
+    z-index: 9999999;
+    height: 100vh;
+    transform: translateX(-150%);
+    opacity: 0;
+    transition: all 0.3s ease;
+  }
+
+  .navContentShow {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  .navList {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .navLink {
+    color: var(--black-color);
+  }
+
+  .navBarWhite .navLink {
+    color: var(--black-color);
+  }
+
+  .navToggle {
+    display: block;
+    background: transparent;
+    font-size: 2.5rem;
+    color: var(--white-color);
+  }
+
+  .navBarWhite .navToggle {
+    color: var(--black-color);
+  }
+}

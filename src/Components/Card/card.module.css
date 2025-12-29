@@ -1,0 +1,240 @@
+.workCard {
+  position: sticky;
+  top: 0;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  max-height: 100vh;
+  transform-origin: center;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  overflow: hidden;
+}
+
+/* work card image */
+.workCardImage {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  inset: 0;
+  max-height: 100vh;
+  height: auto;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* work card center text */
+.workCardName {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.workCardHeading {
+  font-family: var(--heading-font);
+  color: var(--white-color);
+}
+
+/* ********************************* work card end */
+
+.testimonialCard {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  background: #f5f5f5;
+  border: 4px solid #fff;
+  backdrop-filter: blur(20px);
+  box-shadow: 1vw 0.75vw 2vw #00000017;
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 20px;
+  min-height: 500px;
+}
+
+.TestimonialCardProfile {
+  box-shadow: 1vw 0.75vw 2vw #00000017;
+  background: var(--white-background);
+  position: absolute;
+  right: -50px;
+  top: 150px;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* testimonial card image */
+.testimonialCardImage {
+  width: 140px;
+  height: 140px;
+  border-radius: 100px;
+  object-fit: cover;
+}
+
+/* testimonial card text area */
+.testimonialCardText {
+  background: var(--white-background);
+  position: absolute;
+  bottom: -100px;
+  left: -50px;
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  box-shadow: 1vw 0.75vw 2vw #00000017;
+}
+
+/* testimonial rating star */
+.testimonialCardStar {
+  position: absolute;
+  display: flex;
+  font-size: var(--h5-fontsize);
+  color: var(--blue-color);
+  align-items: center;
+  box-shadow: 1vw 0.75vw 2vw #00000017;
+  width: auto;
+  top: 50px;
+  left: -50px;
+  background: var(--white-background);
+  height: 100px;
+  padding: 0 20px;
+  border-radius: 20px;
+}
+
+/* ************************************ testimonial end */
+
+.teamCard {
+  position: relative;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.teamCardImage {
+  max-width: 100%;
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+.teamCard:nth-child(even) {
+  justify-self: end;
+}
+
+.teamCardFlex {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  position: relative;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.teamCardText {
+  position: relative;
+  text-transform: uppercase;
+}
+
+@media (max-width: 767.98px) {
+  .testimonialCard {
+    justify-content: start;
+  }
+
+  .testimonialCardImage {
+    margin-top: -100px;
+  }
+
+  .testimonialCardStar {
+    left: 0;
+  }
+
+  .testimonialCardText {
+    bottom: 0;
+    left: 0;
+  }
+
+  .TestimonialCardProfile {
+    right: 0;
+  }
+
+  .teamCardImage {
+    height: 400px;
+  }
+
+  .teamCard {
+    max-width: 100%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .testimonialCard {
+    justify-content: start;
+  }
+
+  .testimonialCardImage {
+    margin-top: -100px;
+  }
+
+  .testimonialCardStar {
+    left: 0;
+  }
+
+  .testimonialCardText {
+    bottom: 0;
+    left: 0;
+  }
+
+  .TestimonialCardProfile {
+    right: 0;
+  }
+
+  .teamCardImage {
+    height: 500px;
+  }
+
+  .teamCard {
+    margin-bottom: 20px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  .testimonialCard {
+    justify-content: start;
+  }
+
+  .testimonialCardImage {
+    margin-top: -100px;
+  }
+
+  .testimonialCardStar {
+    left: -20px;
+  }
+
+  .testimonialCardText {
+    bottom: -40px;
+    left: -20px;
+  }
+
+  .TestimonialCardProfile {
+    right: -20px;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1599.98px) {
+  .TestimonialCardProfile {
+    top: 80px;
+  }
+}

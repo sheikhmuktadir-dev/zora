@@ -1,0 +1,58 @@
+.testimonialSection {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  min-height: 100vh;
+  padding: var(--section-bottom-padding);
+  background: var(--gray-background);
+}
+
+/* testimonial card grid how many card want to show in a row */
+.testimonialCardGrid {
+  padding: var(--content-top-space);
+  position: relative;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 15rem;
+  column-gap: 5rem;
+  z-index: 50;
+}
+
+/* testimonial sticky heading */
+.testimonialHeading {
+  position: sticky;
+  z-index: 1;
+  height: 100vh;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  align-items: center;
+}
+
+@media (max-width: 767.98px) {
+  .testimonialCardGrid {
+    grid-template-columns: 1fr;
+    row-gap: 5rem;
+    column-gap: 0rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .testimonialCardGrid {
+    row-gap: 6rem;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 4rem;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1599.98px) {
+  .testimonialCardGrid {
+    column-gap: 0rem;
+  }
+}

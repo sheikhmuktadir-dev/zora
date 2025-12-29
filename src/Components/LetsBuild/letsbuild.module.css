@@ -1,0 +1,50 @@
+.letsBuildSection {
+  max-width: 100%;
+  width: 100%;
+  min-height: 150vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.letsBuildContent {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: var(--content-width);
+  width: 100%;
+  margin: 0 auto;
+  gap: 80px;
+  text-align: center;
+  z-index: 20;
+}
+
+.letsBuildHeading {
+  color: var(--white-color);
+  font-family: var(--heading-font);
+  font-weight: 500;
+  line-height: 1em;
+  font-size: var(--h1-fontsize);
+}
+
+.letsBuildContentCircle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: var(--black-background);
+  border-radius: 50%;
+  opacity: 1;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+@media (max-width: 1023.98px) {
+  .letsBuildSection {
+    min-height: 100vh;
+  }
+}

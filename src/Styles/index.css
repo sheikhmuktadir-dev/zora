@@ -1,0 +1,300 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@font-face {
+  font-family: "BeautiqueDisplay";
+  src: url("../assets/fonts/BeautiqueDisplay-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "BeautiqueDisplay";
+  src: url("../assets/fonts/BeautiqueDisplay-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --body-background: #ffffff;
+  --body-font: "Inter", sans-serif;
+  --heading-font: "BeautiqueDisplay", sans-serif;
+
+  /* container */
+  --container-width: 1800px;
+  --container-space: clamp(16px, 3vw, 48px);
+  --content-width: 1450px;
+
+  /* button */
+  --button-height: 50px;
+  --button-padding: 0 25px;
+  --button-radius: 100px;
+
+  /* background */
+  --blur-background: #cecece33;
+  --white-background: #ffffff;
+  --blue-background: rgb(29, 24, 128);
+  --black-background: #000000;
+  --gray-background: #f5f5f5;
+
+  /* color */
+  --white-color: #ffffff;
+  --blue-color: rgb(29, 24, 128);
+  --black-color: #000000;
+  --gray-color: #f5f5f5;
+
+  /* fontsize */
+  --hero-heading: 30rem;
+  --scroll-heading: 22rem;
+  --normal-fontsize: 1rem;
+  --h1-fontsize: 10rem;
+  --h2-fontsize: 5.5rem;
+  --h3-fontsize: 3.5rem;
+  --h4-fontsize: 2.5rem;
+  --h5-fontsize: 1.8rem;
+  --h6-fontsize: 1.2rem;
+
+  /* space */
+  --section-padding: 180px 0;
+  --section-top-padding: 180px 0 0;
+  --section-bottom-padding: 0 0 180px;
+  --content-top-space: 80px 0 0;
+  --content-bottom-space: 0 0 80px;
+  --footer-padding: 180px 0 0;
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    /* container */
+    --container-width: 100%;
+    --container-space: clamp(16px, 3vw, 48px);
+    --content-width: 100%;
+
+    /* button */
+    --button-height: 50px;
+    --button-padding: 0 25px;
+    --button-radius: 100px;
+
+    /* fontsize */
+    --hero-heading: 8rem;
+    --scroll-heading: 7rem;
+    --normal-fontsize: 1rem;
+    --h1-fontsize: 4rem;
+    --h2-fontsize: 2.5rem;
+    --h3-fontsize: 2rem;
+    --h4-fontsize: 1.8rem;
+    --h5-fontsize: 1.5rem;
+    --h6-fontsize: 1.2rem;
+
+    /* space */
+    --section-padding: 100px 0;
+    --section-top-padding: 100px 0 0;
+    --section-bottom-padding: 0 0 100px;
+    --content-top-space: 50px 0 0;
+    --content-bottom-space: 0 0 50px;
+    --footer-padding: 100px 0 0;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  :root {
+    /* container */
+    --container-width: 100%;
+    --container-space: clamp(16px, 3vw, 48px);
+    --content-width: 100%;
+
+    /* button */
+    --button-height: 50px;
+    --button-padding: 0 25px;
+    --button-radius: 100px;
+
+    /* fontsize */
+    --hero-heading: 15rem;
+    --scroll-heading: 12rem;
+    --normal-fontsize: 1rem;
+    --h1-fontsize: 5rem;
+    --h2-fontsize: 3rem;
+    --h3-fontsize: 2.5rem;
+    --h4-fontsize: 2rem;
+    --h5-fontsize: 1.5rem;
+    --h6-fontsize: 1.2rem;
+
+    /* space */
+    --section-padding: 100px 0;
+    --section-top-padding: 100px 0 0;
+    --section-bottom-padding: 0 0 100px;
+    --content-top-space: 50px 0 0;
+    --content-bottom-space: 0 0 50px;
+    --footer-padding: 100px 0 0;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  :root {
+    /* fontsize */
+    --hero-heading: 20rem;
+    --scroll-heading: 15rem;
+    --normal-fontsize: 1rem;
+    --h1-fontsize: 7rem;
+    --h2-fontsize: 4.5rem;
+    --h3-fontsize: 3.5rem;
+    --h4-fontsize: 2.5rem;
+    --h5-fontsize: 1.5rem;
+    --h6-fontsize: 1.2rem;
+
+    /* space */
+    --section-padding: 140px 0;
+    --section-top-padding: 140px 0 0;
+    --section-bottom-padding: 0 0 140px;
+    --content-top-space: 70px 0 0;
+    --content-bottom-space: 0 0 70px;
+    --footer-padding: 140px 0 0;
+  }
+}
+
+@media (min-width: 1280px) and (max-width: 1599.98px) {
+  :root {
+    --content-width: 1100px;
+
+    /* fontsize */
+    --hero-heading: 25rem;
+    --scroll-heading: 20rem;
+    --normal-fontsize: 1rem;
+    --h1-fontsize: 7rem;
+    --h2-fontsize: 4.5rem;
+    --h3-fontsize: 3.5rem;
+    --h4-fontsize: 2.5rem;
+    --h5-fontsize: 1.5rem;
+    --h6-fontsize: 1.2rem;
+
+    /* space */
+    --section-padding: 150px 0;
+    --section-top-padding: 150px 0 0;
+    --section-bottom-padding: 0 0 150px;
+    --content-top-space: 80px 0 0;
+    --content-bottom-space: 0 0 80px;
+    --footer-padding: 150px 0 0;
+  }
+}
+
+@media (min-width: 1600px) and (max-width: 1919.98px) {
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--body-font);
+  font-size: var(--normal-fontsize);
+  font-weight: 400;
+  line-height: 1.4em;
+  background: var(--body-background);
+  color: var(--black-color);
+  overflow-wrap: break-word;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:focus {
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+button:focus {
+  outline: none;
+}
+
+h1 {
+  font-size: var(--h1-fontsize);
+  font-weight: 500;
+  line-height: 1.2em;
+}
+
+h2 {
+  font-size: var(--h2-fontsize);
+  font-weight: 500;
+  line-height: 1.2em;
+}
+
+h3 {
+  font-size: var(--h3-fontsize);
+  font-weight: 500;
+  line-height: 1.2em;
+}
+
+h4 {
+  font-size: var(--h4-fontsize);
+  font-weight: 500;
+  line-height: 1.2em;
+}
+
+h5 {
+  font-size: var(--h5-fontsize);
+  font-weight: 500;
+  line-height: 1.2em;
+}
+
+h6 {
+  font-size: var(--h6-fontsize);
+  font-weight: 500;
+  line-height: 1.2em;
+}
+
+.headingCenter {
+  text-align: center;
+}
+
+.textWhite {
+  color: var(--white-color);
+}

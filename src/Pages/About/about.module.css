@@ -1,0 +1,58 @@
+.aboutTopSection {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  padding: var(--section-padding);
+}
+
+.aboutTopHeading {
+  position: relative;
+  text-indent: 2.5em;
+}
+
+.aboutTopContent {
+  position: relative;
+  padding: var(--content-top-space);
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+
+.aboutTopImage {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+}
+
+.aboutTeamSection {
+  position: relative;
+  max-width: 100%;
+  width: 100%;
+  padding: var(--section-bottom-padding);
+}
+
+.aboutTeamArea {
+  position: relative;
+  max-width: var(--content-width);
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 767.98px) {
+  .aboutTeamArea {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .aboutTopHeading {
+    text-indent: 1.5em;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .aboutTeamArea {
+    gap: 40px;
+  }
+}

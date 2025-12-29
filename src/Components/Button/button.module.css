@@ -1,0 +1,65 @@
+.navButton {
+  position: relative;
+  height: var(--button-height);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  line-height: 1;
+  flex: none;
+  white-space: nowrap;
+  padding: var(--button-padding);
+  border-radius: var(--button-radius);
+  font-weight: 400;
+  color: var(--white-color);
+  background: #2e2e2e00;
+  overflow: hidden;
+  border: 1px solid #ffffff1c;
+  transition: box-shadow 0.3s ease-in;
+}
+
+.navButton:hover {
+  box-shadow: inset 0 0 7px #ffffff2e;
+}
+
+.navButtonDark {
+  border: 1px solid #525252f1;
+  color: var(--black-color);
+}
+
+/* ********************************* nav button end */
+
+.largeButton {
+  position: relative;
+  height: 70px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 40px;
+  border-radius: var(--button-radius);
+  text-align: center;
+  flex: none;
+  font-size: var(--h6-fontsize);
+  overflow: hidden;
+  border: none;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+  background: var(--white-background);
+  transition: all 0.3s ease;
+}
+
+.largeButton:hover {
+  transform: scale(1.08, 1.08);
+}
+
+@media (max-width: 1023.98px) {
+  .navButton {
+    border: 1px solid #525252f1;
+    color: var(--black-color);
+  }
+
+  .largeButton {
+    height: 55px;
+  }
+}
